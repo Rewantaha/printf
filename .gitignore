@@ -1,0 +1,4 @@
+*.o
+demo
+tests/test_printf
+a.out
